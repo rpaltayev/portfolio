@@ -1,46 +1,312 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
-    <link href="https://fonts.googleapis.com/css?family=Nunito" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" type="text/css" href="index.css">
-
-<!--     favicon icons -->
-    <link rel="apple-touch-icon" sizes="180x180" href="images/components/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="images/components/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="images/components/favicon-16x16.png">
-    <link rel="manifest" href="images/components/site.webmanifest">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f7f7f7">
+  <meta name="description" content="Rovshen Paltayev, Senior Software Engineer at Meta Reality Labs. Full-stack systems, spatial interfaces, selected projects, and résumé.">
+  <meta property="og:title" content="Rovshen Paltayev · Software Engineer">
+  <meta property="og:description" content="Full-stack systems and spatial interfaces. Explore selected work by Rovshen Paltayev.">
+  <meta property="og:url" content="https://paltayev.dev/">
+  <meta property="og:type" content="website">
+  <title>Rovshen Paltayev · Software Engineer</title>
+  <link rel="canonical" href="https://paltayev.dev/">
+  <link rel="icon" href="images/components/favicon-32x32.png" type="image/png">
+  <link rel="apple-touch-icon" href="images/components/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="css/work.css">
+  <link rel="stylesheet" href="css/navigation.css">
+  <script src="js/navigation.js" defer></script>
+  <script src="js/landing.js" defer></script>
+  <script src="js/work.js" defer></script>
 </head>
-<body>
-    <canvas id="ui-layer"></canvas>
-    <div class="title container">
-        <div class="row">
-            <div class="col-12 name" style="margin-top: 35%">
-                <h1 id="name" class='custom-fonts'>ROVSHEN PALTAYEV</h1>
+<body class="landing-page">
+  <a class="skip-link" href="#home-content" data-skip-link>Skip to content</a>
+  <main class="page-stage" id="main" tabindex="-1">
+    <section class="page-panel home-panel is-active" id="home-panel" aria-label="Home">
+      <canvas id="pointer-trail" aria-hidden="true"></canvas>
+  <header class="site-header site-shell" id="top">
+    <a class="brand" href="#top" aria-label="Rovshen Paltayev, home">paltayev.dev</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+    <section class="landing-screen" aria-label="Introduction">
+      <div class="landing-main" id="home-content" tabindex="-1">
+        <div class="landing-hero">
+          <h1 class="landing-name">Rovshen Paltayev</h1>
+          <p class="landing-role">Senior Software Engineer</p>
+          <p class="landing-company">Meta · Reality Labs</p>
+          <hr class="landing-divider">
+          <p class="landing-description">Full-stack systems and spatial interfaces.</p>
+          <div class="landing-actions">
+            <a class="button button-primary" href="#work">View selected work</a>
+            <a class="button button-secondary" href="assets/my-resume.pdf" target="_blank" rel="noopener">Résumé <span class="file-label">(PDF)</span><span class="visually-hidden">, opens in a new tab</span></a>
+          </div>
+          <div class="landing-social" aria-label="Find me online">
+            <a class="social-link" href="https://github.com/rpaltayev" target="_blank" rel="noopener"><img class="icon" src="assets/icons/github.svg" width="26" height="26" alt="">GitHub<span class="visually-hidden">, opens in a new tab</span></a>
+            <a class="social-link" href="https://www.linkedin.com/in/rovshenpaltayev/" target="_blank" rel="noopener"><img class="icon" src="assets/icons/linkedin.svg" width="26" height="26" alt="">LinkedIn<span class="visually-hidden">, opens in a new tab</span></a>
+            <a class="social-link" href="mailto:rapaltayev@gmail.com"><img class="icon" src="assets/icons/envelope.svg" width="26" height="26" alt="">Contact</a>
+          </div>
+        </div>
+      </div>
+      <p class="landing-footer site-shell">paltayev.dev</p>
+    </section>
+    </section>
+    <section class="page-panel work-panel dark-surface" id="work-panel" aria-label="Work and experience">
+      <header class="site-header site-shell work-panel-header">
+        <a class="panel-back" href="#top">Back to home</a>
+        <nav class="site-nav" aria-label="Work navigation">
+          <a href="#work" aria-current="page">Work</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a href="assets/my-resume.pdf" target="_blank" rel="noopener">Résumé<span class="visually-hidden"> (PDF, opens in a new tab)</span></a>
+        </nav>
+      </header>
+    <div class="work-content site-shell">
+        <section class="work-hero" id="work" tabindex="-1" aria-labelledby="work-title">
+            <img class="work-signature" src="assets/work-signature.png" width="66" height="24" alt="">
+            <p class="eyebrow">Software Engineer</p>
+            <h2 id="work-title">Selected work.</h2>
+            <p class="work-intro">Full-stack applications, interactive interfaces, and experiments.</p>
+        </section>
+
+        <section class="selected-projects" aria-labelledby="projects-title">
+            <div class="section-heading"><h2 id="projects-title">Selected projects</h2><span aria-hidden="true"></span></div>
+            <article class="feature-project" aria-labelledby="drone-title">
+                <div class="feature-copy">
+                    <h3 id="drone-title">Real-Time<br>Drone Locator</h3>
+                    <p>A location map, temperature chart, and coordinate details in one React interface.</p>
+                    <p class="stack">React / JavaScript</p>
+                    <div class="project-actions">
+                        <button class="button button-primary" type="button" data-open-project="project-drone" aria-haspopup="dialog" aria-controls="project-drone">View project</button>
+                        <a class="text-link" href="https://rpaltayev.github.io/React-Realtime-Visualization/" target="_blank" rel="noopener">Live demo<span class="visually-hidden"> (opens in a new tab)</span></a>
+                    </div>
+                </div>
+                <button class="project-preview drone-preview" type="button" data-open-project="project-drone" aria-haspopup="dialog" aria-controls="project-drone" aria-label="Open the full Real-Time Drone Locator screenshot and project details">
+                    <img src="images/portfolio/react-visualization.png" width="600" height="713" alt="Drone Locator interface with a location map and temperature visualization." loading="lazy" decoding="async">
+                    <span class="preview-caption">Screenshot detail · Open full view</span>
+                </button>
+            </article>
+
+            <article class="feature-project" aria-labelledby="face-title">
+                <div class="feature-copy">
+                    <h3 id="face-title">AI Face Detection</h3>
+                    <p>A full-stack proof of concept for detecting faces in submitted images.</p>
+                    <p class="stack">React / Node.js / PostgreSQL</p>
+                    <div class="project-actions">
+                        <button class="button button-primary" type="button" data-open-project="project-face" aria-haspopup="dialog" aria-controls="project-face">View project</button>
+                        <a class="text-link" href="https://github.com/rpaltayev/face-recognition-web-app" target="_blank" rel="noopener">View source<span class="visually-hidden"> (opens in a new tab)</span></a>
+                    </div>
+                </div>
+                <button class="project-preview face-preview" type="button" data-open-project="project-face" aria-haspopup="dialog" aria-controls="project-face" aria-label="Open the full AI Face Detection screenshot and project details">
+                    <img src="images/portfolio/face-recognition.png" width="516" height="604" alt="Face detection application highlighting faces in a submitted photograph." loading="lazy" decoding="async">
+                    <span class="preview-caption">Screenshot detail · Open full view</span>
+                </button>
+            </article>
+            <div class="more-projects-heading"><h3>More explorations</h3><p>Small applications. Room to experiment.</p></div>
+            <div class="project-grid">
+                <article class="compact-project" aria-labelledby="canvas-title">
+                    <button class="compact-preview canvas-preview" type="button" data-open-project="project-canvas" aria-haspopup="dialog" aria-controls="project-canvas" aria-label="Open Interactive Canvas project details">
+                        <img src="images/portfolio/canvas.png" width="505" height="600" alt="A field of colorful circles on a white canvas." loading="lazy" decoding="async">
+                    </button>
+                    <p class="stack">JavaScript / Canvas</p>
+                    <h4 id="canvas-title">Interactive Canvas</h4>
+                    <p>Moving circles grow as the pointer approaches, then settle back into the field.</p>
+                    <div class="compact-actions"><button class="text-link" type="button" data-open-project="project-canvas" aria-haspopup="dialog" aria-controls="project-canvas">View project</button><a class="text-link" href="https://rpaltayev.github.io/dynamic-canvas/" target="_blank" rel="noopener">Live demo<span class="visually-hidden"> (opens in a new tab)</span></a></div>
+                </article>
+                <article class="compact-project" aria-labelledby="robo-title">
+                    <button class="compact-preview robo-preview" type="button" data-open-project="project-robo" aria-haspopup="dialog" aria-controls="project-robo" aria-label="Open Robo-Friends project details">
+                        <img src="images/portfolio/robo-friends.png" width="531" height="605" alt="Robo-Friends search field and a grid of illustrated robot cards." loading="lazy" decoding="async">
+                    </button>
+                    <p class="stack">React / APIs</p>
+                    <h4 id="robo-title">Robo-Friends</h4>
+                    <p>A responsive directory of robot characters that filters as you type.</p>
+                    <div class="compact-actions"><button class="text-link" type="button" data-open-project="project-robo" aria-haspopup="dialog" aria-controls="project-robo">View project</button><a class="text-link" href="https://rpaltayev.github.io/robo-friends/" target="_blank" rel="noopener">Live demo<span class="visually-hidden"> (opens in a new tab)</span></a></div>
+                </article>
+                <article class="compact-project" aria-labelledby="beatbox-title">
+                    <button class="compact-preview beatbox-preview" type="button" data-open-project="project-beatbox" aria-haspopup="dialog" aria-controls="project-beatbox" aria-label="Open BeatBox project details">
+                        <img src="images/portfolio/beatbox.png" width="507" height="602" alt="Java BeatBox application with an instrument sequencer and beat-sharing panel." loading="lazy" decoding="async">
+                    </button>
+                    <p class="stack">Java / Swing</p>
+                    <h4 id="beatbox-title">BeatBox</h4>
+                    <p>A desktop sequencer for creating beats and sharing saved patterns with peers.</p>
+                    <div class="compact-actions"><button class="text-link" type="button" data-open-project="project-beatbox" aria-haspopup="dialog" aria-controls="project-beatbox">View project</button><a class="text-link" href="https://github.com/rpaltayev/java-beat-box" target="_blank" rel="noopener">View source<span class="visually-hidden"> (opens in a new tab)</span></a></div>
+                </article>
             </div>
-            <div class="col-12 title">
-                <h2 id="job-title" class='custom-fonts'>Software Engineer</h2>
+        </section>
+
+        <section class="about-section" id="about" tabindex="-1" aria-labelledby="about-title">
+            <div class="section-heading"><h2 id="about-title">About &amp; experience</h2><span aria-hidden="true"></span></div>
+            <div class="about-layout">
+                <div class="about-introduction">
+                    <h3>Across the stack.<br>Close to the experience.</h3>
+                    <p>I’m a Senior Software Engineer at Meta Reality Labs. My work spans UX foundations, localization, and spatial systems.</p>
+                    <p>I enjoy challenging problems and bringing complex ideas into usable software.</p>
+                    <a class="button button-secondary" href="assets/my-resume.pdf" target="_blank" rel="noopener">View résumé (PDF)<span class="visually-hidden"> (opens in a new tab)</span></a>
+                </div>
+                <div class="experience-list">
+                    <article class="experience-item">
+                        <div class="experience-meta"><h4>Meta Reality Labs</h4><p>Apr 2022 – Present</p></div>
+                        <p class="experience-role">Senior Software Engineer</p>
+                        <p>Built the Navigator OS UX foundation, one-to-many peer-to-peer localization, and a spatial positioning model, shipping across the stack.</p>
+                        <p class="experience-note">Contributions also include internal invention submissions.</p>
+                    </article>
+                    <article class="experience-item">
+                        <div class="experience-meta"><h4>Ping Identity</h4><p>Mar 2019 – Apr 2022</p></div>
+                        <p class="experience-role">Senior Software Engineer · Apr 2021 – Apr 2022<br>Software Engineer · Mar 2019 – Apr 2021</p>
+                    </article>
+                    <article class="experience-item">
+                        <div class="experience-meta"><h4>Brighten Technology Solutions</h4><p>Jan 2017 – Mar 2019</p></div>
+                        <p class="experience-role">Full Stack Engineer</p>
+                    </article>
+                    <article class="experience-item">
+                        <div class="experience-meta"><h4>North American University</h4><p>Aug 2016 – Jan 2017</p></div>
+                        <p class="experience-role">Software Developer</p>
+                    </article>
+                </div>
             </div>
-            <div class="col-12"><hr></div>
-            <div class="col-12 icons">
-                <ul id="social">
-                    <li class="social-li"><a  href="https://github.com/rpaltayev" target="_blank" class="fab fa-github"></a></li>
-                    <li class="social-li"><a  href="" target="_blank" class="fab fa-linkedin"></a></li>
-                    <li class="social-li"><a  href="https://www.facebook.com/RovshenPaltayev" target="_blank" class="fab fa-facebook"></a></li>
-                </ul>
+            <div class="credentials">
+                <div><p class="eyebrow">Education</p><h3>MS Computer Science</h3><p>Software Engineering · North American University<br>2016–2019</p></div>
+                <div><p class="eyebrow">Selected credentials</p><h3>Java &amp; programming</h3><p>OCA Java SE Programmer certification<br>Gold Medal · National Programming Project Contest, Turkmenistan, 2010</p></div>
             </div>
-            <div class="col-12 buttons">
-                <ul class="buttons-ul">
-                    <li class="resume-li"><a class="portf-btn portf" href="portfolio.html">Portfolio</a></li>
-                    <li class="resume-li"><a class="portf-btn resume" href="./assets/my-resume.pdf">Resume</a></li>
-                </ul>
+        </section>
+    </div>
+    <footer class="site-footer site-shell work-footer" id="contact" tabindex="-1">
+        <div class="footer-contact"><p class="eyebrow">Get in touch</p><h2>Let’s talk.</h2><a class="text-link footer-email" href="mailto:rapaltayev@gmail.com">rapaltayev@gmail.com</a></div>
+        <div class="footer-details">
+            <nav class="footer-socials" aria-label="Contact and social links">
+                <a class="social-link" href="mailto:rapaltayev@gmail.com"><img class="icon" src="assets/icons/envelope.svg" width="20" height="20" alt="">Email</a>
+                <a class="social-link" href="https://github.com/rpaltayev" target="_blank" rel="noopener"><img class="icon" src="assets/icons/github.svg" width="20" height="20" alt="">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+                <a class="social-link" href="https://www.linkedin.com/in/rovshenpaltayev/" target="_blank" rel="noopener"><img class="icon" src="assets/icons/linkedin.svg" width="20" height="20" alt="">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
+            </nav>
+            <p class="copyright">© 2026 Rovshen Paltayev</p>
+        </div>
+    </footer>
+    </section>
+  </main>
+  <div class="page-reveal" id="page-reveal" aria-hidden="true" hidden></div>
+    <dialog class="project-dialog dark-surface" id="project-drone" aria-labelledby="drone-dialog-title">
+        <div class="dialog-heading">
+            <h2 id="drone-dialog-title">Real-Time Drone Locator</h2>
+            <button class="dialog-close" type="button" data-close-dialog autofocus>Close<span class="visually-hidden"> project details</span></button>
+        </div>
+        <div class="dialog-body">
+            <figure class="dialog-image">
+                <img src="images/portfolio/react-visualization.png" width="600" height="713" alt="Drone Locator interface with a location map and temperature visualization." loading="lazy" decoding="async">
+                <figcaption>Original project screenshot</figcaption>
+            </figure>
+            <div class="dialog-copy">
+                <p class="eyebrow">React interface</p>
+                <h3>Location and telemetry, together.</h3>
+                <p>A React application that displays location, temperature, and coordinate details in one interface. The map and chart make the changing data visible alongside its location context.</p>
+                <p class="stack">React / JavaScript / HTML &amp; CSS</p>
+                <div class="dialog-actions">
+                    <a class="button button-primary" href="https://rpaltayev.github.io/React-Realtime-Visualization/" target="_blank" rel="noopener">Live demo<span class="visually-hidden"> (opens in a new tab)</span></a>
+                            <a class="text-link" href="https://github.com/rpaltayev/React-Realtime-Visualization" target="_blank" rel="noopener">View source<span class="visually-hidden"> (opens in a new tab)</span></a>
+                </div>
+                <a class="text-link screenshot-link" href="images/portfolio/react-visualization.png" target="_blank" rel="noopener" data-project-fallback>Open original screenshot<span class="visually-hidden"> (opens in a new tab)</span></a>
             </div>
         </div>
-    </div>
-    <script type="text/javascript" src="js/canvas.min.js"></script>
-    <script src="js/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/tilt.js/1.2.1/tilt.jquery.min.js" ></script> <!-- Load jQuery first -->
+    </dialog>
+
+    <dialog class="project-dialog dark-surface" id="project-face" aria-labelledby="face-dialog-title">
+        <div class="dialog-heading">
+            <h2 id="face-dialog-title">AI Face Detection</h2>
+            <button class="dialog-close" type="button" data-close-dialog autofocus>Close<span class="visually-hidden"> project details</span></button>
+        </div>
+        <div class="dialog-body">
+            <figure class="dialog-image">
+                <img src="images/portfolio/face-recognition.png" width="516" height="604" alt="Face detection application highlighting faces in a submitted photograph." loading="lazy" decoding="async">
+                <figcaption>Original project screenshot</figcaption>
+            </figure>
+            <div class="dialog-copy">
+                <p class="eyebrow">Full-stack proof of concept</p>
+                <h3>Exploring face detection on the web.</h3>
+                <p>An application for submitting images and detecting faces, with a React frontend and a separate Node.js and Express API. The project uses PostgreSQL and bcrypt for its account-related backend functionality.</p>
+                <p class="stack">React / Node.js / Express / PostgreSQL / bcrypt</p>
+                <div class="dialog-actions">
+                    <a class="button button-primary" href="https://github.com/rpaltayev/face-recognition-web-app" target="_blank" rel="noopener">Frontend source<span class="visually-hidden"> (opens in a new tab)</span></a>
+                            <a class="text-link" href="https://github.com/rpaltayev/face-recognition-api" target="_blank" rel="noopener">API source<span class="visually-hidden"> (opens in a new tab)</span></a>
+                </div>
+                <a class="text-link screenshot-link" href="images/portfolio/face-recognition.png" target="_blank" rel="noopener" data-project-fallback>Open original screenshot<span class="visually-hidden"> (opens in a new tab)</span></a>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="project-dialog dark-surface" id="project-canvas" aria-labelledby="canvas-dialog-title">
+        <div class="dialog-heading">
+            <h2 id="canvas-dialog-title">Interactive Canvas</h2>
+            <button class="dialog-close" type="button" data-close-dialog autofocus>Close<span class="visually-hidden"> project details</span></button>
+        </div>
+        <div class="dialog-body">
+            <figure class="dialog-image">
+                <img src="images/portfolio/canvas.png" width="505" height="600" alt="A field of colorful circles on a white canvas." loading="lazy" decoding="async">
+                <figcaption>Original project screenshot</figcaption>
+            </figure>
+            <div class="dialog-copy">
+                <p class="eyebrow">Creative coding</p>
+                <h3>A small interaction with a playful response.</h3>
+                <p>Circles move around the canvas at different sizes. As they approach the pointer, they grow toward a maximum radius, then shrink as they move away.</p>
+                <p class="stack">JavaScript / HTML Canvas / CSS</p>
+                <div class="dialog-actions">
+                    <a class="button button-primary" href="https://rpaltayev.github.io/dynamic-canvas/" target="_blank" rel="noopener">Live demo<span class="visually-hidden"> (opens in a new tab)</span></a>
+                            <a class="text-link" href="https://github.com/rpaltayev/dynamic-canvas" target="_blank" rel="noopener">View source<span class="visually-hidden"> (opens in a new tab)</span></a>
+                </div>
+                <a class="text-link screenshot-link" href="images/portfolio/canvas.png" target="_blank" rel="noopener" data-project-fallback>Open original screenshot<span class="visually-hidden"> (opens in a new tab)</span></a>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="project-dialog dark-surface" id="project-robo" aria-labelledby="robo-dialog-title">
+        <div class="dialog-heading">
+            <h2 id="robo-dialog-title">Robo-Friends</h2>
+            <button class="dialog-close" type="button" data-close-dialog autofocus>Close<span class="visually-hidden"> project details</span></button>
+        </div>
+        <div class="dialog-body">
+            <figure class="dialog-image">
+                <img src="images/portfolio/robo-friends.png" width="531" height="605" alt="Robo-Friends search field and a grid of illustrated robot cards." loading="lazy" decoding="async">
+                <figcaption>Original project screenshot</figcaption>
+            </figure>
+            <div class="dialog-copy">
+                <p class="eyebrow">React experiment</p>
+                <h3>Search that responds as you type.</h3>
+                <p>A responsive React application with a searchable set of robot character cards. External APIs supply user data and images, and the visible cards update as the search changes.</p>
+                <p class="stack">React / JavaScript / HTML &amp; CSS / APIs</p>
+                <div class="dialog-actions">
+                    <a class="button button-primary" href="https://rpaltayev.github.io/robo-friends/" target="_blank" rel="noopener">Live demo<span class="visually-hidden"> (opens in a new tab)</span></a>
+                            <a class="text-link" href="https://github.com/rpaltayev/robo-friends" target="_blank" rel="noopener">View source<span class="visually-hidden"> (opens in a new tab)</span></a>
+                </div>
+                <a class="text-link screenshot-link" href="images/portfolio/robo-friends.png" target="_blank" rel="noopener" data-project-fallback>Open original screenshot<span class="visually-hidden"> (opens in a new tab)</span></a>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="project-dialog dark-surface" id="project-beatbox" aria-labelledby="beatbox-dialog-title">
+        <div class="dialog-heading">
+            <h2 id="beatbox-dialog-title">BeatBox</h2>
+            <button class="dialog-close" type="button" data-close-dialog autofocus>Close<span class="visually-hidden"> project details</span></button>
+        </div>
+        <div class="dialog-body">
+            <figure class="dialog-image">
+                <img src="images/portfolio/beatbox.png" width="507" height="602" alt="Java BeatBox application with an instrument sequencer and beat-sharing panel." loading="lazy" decoding="async">
+                <figcaption>Original project screenshot</figcaption>
+            </figure>
+            <div class="dialog-copy">
+                <p class="eyebrow">Java desktop application</p>
+                <h3>Make a pattern. Share a beat.</h3>
+                <p>A Java Swing sequencer with a selection of instrument sounds. Users can save beat patterns and share them with peers connected to the same server.</p>
+                <p class="stack">Java / Swing / Client-server application</p>
+                <div class="dialog-actions">
+                    <a class="button button-primary" href="https://github.com/rpaltayev/java-beat-box" target="_blank" rel="noopener">View source<span class="visually-hidden"> (opens in a new tab)</span></a>
+                </div>
+                <a class="text-link screenshot-link" href="images/portfolio/beatbox.png" target="_blank" rel="noopener" data-project-fallback>Open original screenshot<span class="visually-hidden"> (opens in a new tab)</span></a>
+            </div>
+        </div>
+    </dialog>
 </body>
 </html>

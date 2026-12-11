@@ -1,0 +1,112 @@
+{
+  "name": "Rovshen Paltayev",
+  "headline": "Senior Software Engineer",
+  "summary": "Senior software engineer building operating-system user experiences, spatial interaction systems, and full-stack platforms. Experience spanning architecture, foundational systems, and production feature delivery across the stack.",
+  "contact": {
+    "email": "rapaltayev@gmail.com",
+    "website": "paltayev.dev",
+    "website_url": "https://paltayev.dev/",
+    "linkedin": "linkedin.com/in/rovshenpaltayev",
+    "linkedin_url": "https://www.linkedin.com/in/rovshenpaltayev/",
+    "github": "github.com/rpaltayev",
+    "github_url": "https://github.com/rpaltayev"
+  },
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "employer": "Meta - Reality Labs",
+      "dates": "Apr 2022 - Present",
+      "bullets": [
+        "Built architecture and foundational systems for Project Navigator, a major overhaul of operating-system UX.",
+        "Demonstrated peer-to-peer, one-to-many device localization.",
+        "Developed a novel spatial positioning model for lightweight UI.",
+        "Shipped features across vertical and horizontal layers of the stack, connecting foundational systems with user-facing experiences."
+      ],
+      "note": "Internal invention submissions."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "employer": "Ping Identity",
+      "dates": "Apr 2021 - Apr 2022",
+      "bullets": [
+        "Integrated and released an acquired identity orchestration product with PingOne using MongoDB, Redis, and Node.js.",
+        "Designed, implemented, and released a generally available flow orchestration service that connects external APIs to the platform.",
+        "Built integration plugins and maintained stateful and stateless platform services in a CI/CD microservice architecture.",
+        "Prototyped a Neo4j authorization model to represent many-to-many relationships beyond the existing document-database design."
+      ]
+    },
+    {
+      "role": "Software Engineer",
+      "employer": "Ping Identity",
+      "dates": "Mar 2019 - Apr 2021",
+      "bullets": [
+        "Redesigned the permission-calculation service, increasing throughput by at least 50x and efficiency by at least 5x, and reducing response size by 70x in worst-case scenarios.",
+        "Developed distributed microservices supporting 99.99% availability, high throughput, and fault tolerance.",
+        "Coordinated platform-wide deployments across teams and built and refactored React components for the identity-management UI."
+      ]
+    }
+  ],
+  "earlier_experience": [
+    {
+      "role": "Full Stack Engineer",
+      "employer": "Brighten Technology Solutions",
+      "dates": "Jan 2017 - Mar 2019",
+      "bullets": [
+        "Built Python web-crawling software to expand product sourcing and a React/Python application for online deal discovery and checkout.",
+        "Worked on a six-person agile team to prioritize and scope feature requests."
+      ]
+    },
+    {
+      "role": "Software Developer",
+      "employer": "North American University",
+      "dates": "Aug 2016 - Jan 2017",
+      "bullets": [
+        "Modernized UI code with React and Redux, modularized legacy code, and added unit tests.",
+        "Built a code execution and grading framework with reporting capabilities."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "category": "Languages and web",
+      "items": "Java, Python, JavaScript, SQL, CQL, HTML5, CSS3"
+    },
+    {
+      "category": "Application development",
+      "items": "Spring Boot, React, Redux, Node.js, Express.js, REST APIs"
+    },
+    {
+      "category": "Data systems",
+      "items": "MySQL, PostgreSQL, Cassandra, MongoDB, Redis, Elasticsearch"
+    },
+    {
+      "category": "Platform and delivery",
+      "items": "AWS, Docker, Kubernetes, Jenkins, Kafka, ZooKeeper"
+    },
+    {
+      "category": "Observability",
+      "items": "Splunk, New Relic, Datadog"
+    }
+  ],
+  "education": {
+    "degree": "M.S. in Computer Science, Software Engineering",
+    "institution": "North American University",
+    "date": "May 2019"
+  },
+  "projects": [
+    {
+      "name": "Face Recognition and Detection Web Application",
+      "dates": "Sep 2020 - Dec 2021",
+      "description": "Built a React application using AI REST APIs and persistent face data for recognition, with Node.js, Express.js, and PostgreSQL on the back end."
+    },
+    {
+      "name": "Travel Guide",
+      "dates": "Oct 2018 - Dec 2018",
+      "description": "Contributed to a community open-source project, improving React listing-page rendering through state management, memoization, and react-window."
+    }
+  ],
+  "credentials": [
+    "OCA Certified Associate, Java SE Programmer - Nov 2018",
+    "Ping Identity team award - 2021"
+  ]
+}

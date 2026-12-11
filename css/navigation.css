@@ -1,0 +1,312 @@
+/* Both panels remain in document flow until navigation is enhanced by JavaScript. */
+.page-stage {
+  flex: 1;
+  min-width: 0;
+}
+
+.page-panel {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+}
+
+.home-panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+  min-height: 100dvh;
+  background: var(--bg);
+}
+
+.home-panel #pointer-trail {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.home-panel > :not(#pointer-trail) {
+  position: relative;
+  z-index: 1;
+}
+
+.home-panel > .site-header {
+  flex: 0 0 auto;
+}
+
+.home-panel .landing-screen {
+  flex: 1 0 auto;
+  min-height: calc(100svh - 4.75rem);
+  min-height: calc(100dvh - 4.75rem);
+}
+
+.home-panel .landing-main {
+  padding-block: clamp(1.5rem, 4vh, 3rem);
+}
+
+.home-panel .landing-hero {
+  margin-top: 0;
+}
+
+.home-panel .landing-divider {
+  margin-block: 2.25rem 1.75rem;
+}
+
+.home-panel .landing-actions {
+  margin-top: 3rem;
+}
+
+.home-panel .landing-social {
+  margin-top: 2.5rem;
+}
+
+.home-panel .landing-footer {
+  padding-block: 1.125rem 1.5rem;
+}
+
+html.panel-navigation,
+html.panel-navigation body.landing-page {
+  height: 100%;
+  overflow: hidden;
+}
+
+html.panel-navigation .landing-page > .page-stage {
+  position: fixed;
+  inset: 0;
+}
+
+html.panel-navigation .page-panel {
+  position: absolute;
+  inset: 0;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+html.panel-navigation .page-panel.is-active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+html.panel-navigation .home-panel .landing-screen {
+  min-height: 0;
+}
+
+html.panel-navigation.is-navigating .page-panel {
+  pointer-events: none;
+}
+
+.page-reveal {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  background: #172446;
+  pointer-events: none;
+  transform-origin: 0 0;
+  will-change: clip-path;
+}
+
+.page-reveal[hidden] {
+  display: none;
+}
+
+.page-stage:focus,
+.page-panel [tabindex="-1"]:focus {
+  outline: none;
+}
+
+/* The work panel and its native dialogs share a palette, independent of home. */
+.work-panel,
+.dark-surface {
+  color-scheme: dark;
+  --bg: #0e1826;
+  --ink: #f3f5f8;
+  --muted: #b7c5db;
+  --accent: #a7c4ff;
+  --line: #34465f;
+  --surface: #172438;
+  --surface-hover: #21334c;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.work-panel {
+  scrollbar-gutter: stable;
+}
+
+html.panel-navigation body.dialog-open .work-panel {
+  overflow-y: hidden;
+}
+
+.work-panel .work-panel-header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  min-height: 4.75rem;
+  padding-block: .75rem;
+  border-color: var(--line);
+  background: var(--bg);
+}
+
+.work-panel-header .site-nav {
+  min-width: 0;
+}
+
+.panel-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 750;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.panel-back:hover {
+  color: var(--accent);
+}
+
+.work-panel [id] {
+  scroll-margin-top: 7rem;
+}
+
+.work-panel .work-signature {
+  display: none;
+}
+
+:is(.work-panel, .dark-surface) .stack {
+  color: var(--muted);
+}
+
+:is(.work-panel, .dark-surface) .button-primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #102039;
+}
+
+:is(.work-panel, .dark-surface) .button-primary:hover {
+  border-color: #c6d9ff;
+  background: #c6d9ff;
+  color: #0e1826;
+}
+
+:is(.work-panel, .dark-surface) .button-secondary {
+  border-color: var(--line);
+  background: transparent;
+  color: var(--ink);
+}
+
+:is(.work-panel, .dark-surface) .button-secondary:hover {
+  border-color: var(--accent);
+  background: var(--surface-hover);
+}
+
+:is(.work-panel, .dark-surface) .text-link:hover {
+  color: #d1e2ff;
+}
+
+:is(.work-panel, .dark-surface) .icon {
+  filter: brightness(0) invert(1);
+  opacity: .94;
+}
+
+.work-panel .section-heading > span {
+  background: var(--line);
+}
+
+:is(.work-panel, .dark-surface) :is(.project-preview, .compact-preview, .dialog-image) {
+  border-color: var(--line);
+  background: var(--surface);
+}
+
+:is(.work-panel, .dark-surface) :is(.project-preview, .compact-preview):hover {
+  border-color: var(--accent);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, .22);
+}
+
+:is(.work-panel, .dark-surface) .preview-caption {
+  border-color: var(--line);
+  background: rgba(14, 24, 38, .96);
+  color: var(--ink);
+}
+
+:is(.work-panel, .dark-surface) :is(.project-preview, .compact-preview, .dialog-image) img {
+  filter: none;
+  opacity: 1;
+}
+
+.dark-surface .dialog-close {
+  border-color: var(--line);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.dark-surface .dialog-close:hover {
+  border-color: var(--accent);
+  background: var(--surface-hover);
+}
+
+.project-dialog.dark-surface::backdrop {
+  background: rgba(2, 7, 14, .8);
+}
+
+:is(.work-panel, .dark-surface)::selection,
+:is(.work-panel, .dark-surface) ::selection {
+  background: #b7d0ff;
+  color: #0e1826;
+}
+
+@media (max-height: 800px) {
+  .home-panel .landing-main { padding-block: 1.5rem 1.25rem; }
+  .home-panel .landing-name { margin-bottom: .5rem; font-size: clamp(2rem, 4.8vw, 3.75rem); }
+  .home-panel .landing-role { font-size: clamp(1.375rem, 2.4vw, 1.875rem); }
+  .home-panel .landing-company { font-size: clamp(1.0625rem, 1.7vw, 1.375rem); }
+  .home-panel .landing-divider { margin-block: 1.5rem 1.25rem; }
+  .home-panel .landing-description { font-size: clamp(1.125rem, 1.8vw, 1.375rem); }
+  .home-panel .landing-actions { margin-top: 2rem; }
+  .home-panel .landing-actions .button { min-height: 3.5rem; font-size: 1.25rem; }
+  .home-panel .landing-social { margin-top: 1.75rem; }
+  .home-panel .landing-footer { padding-block: 1rem; }
+}
+
+@media (max-height: 660px) {
+  .home-panel .landing-main { padding-block: 1rem .75rem; }
+  .home-panel .landing-name { font-size: clamp(2rem, 4.5vw, 3.25rem); line-height: 1.1; }
+  .home-panel .landing-role { font-size: clamp(1.25rem, 2.1vw, 1.625rem); line-height: 1.3; }
+  .home-panel .landing-company { font-size: 1.0625rem; }
+  .home-panel .landing-divider { margin-block: 1.125rem .875rem; }
+  .home-panel .landing-description { font-size: 1.0625rem; line-height: 1.4; }
+  .home-panel .landing-actions { margin-top: 1.5rem; }
+  .home-panel .landing-actions .button { min-height: 3.125rem; font-size: 1.125rem; }
+  .home-panel .landing-social { margin-top: 1.25rem; font-size: 1.0625rem; }
+  .home-panel .landing-social .icon { width: 1.375rem; height: 1.375rem; }
+  .home-panel .landing-footer { padding-block: .75rem; font-size: 1rem; }
+}
+
+@media (max-width: 640px) {
+  .work-panel .work-panel-header { flex-wrap: wrap; gap: .5rem 1rem; }
+  .work-panel .work-panel-header .site-nav { width: 100%; gap: .75rem; }
+  .work-panel .work-panel-header .site-nav a { min-height: 2.75rem; display: inline-flex; align-items: center; }
+  .work-panel [id] { scroll-margin-top: 10rem; }
+}
+
+/* A scrollable home keeps native vertical pan and pinch zoom available. */
+.home-panel .landing-main {
+  touch-action: pan-y pinch-zoom;
+}
+
+.home-panel.touch-trail-ready .landing-main {
+  touch-action: pinch-zoom;
+}
+
+.home-panel.is-touch-drawing .landing-main {
+  -webkit-user-select: none;
+  user-select: none;
+}

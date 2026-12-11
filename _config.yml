@@ -1,1 +1,5 @@
 theme: jekyll-theme-cayman
+exclude:
+  - README.md
+  - design-qa.md
+  - resume/
